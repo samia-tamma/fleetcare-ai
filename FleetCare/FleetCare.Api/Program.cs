@@ -1,3 +1,6 @@
+using FleetCare.Api.Data;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -5,6 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+builder.Services.AddDbContext<FleetCareDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("FleetCare")));
 
 var app = builder.Build();
 
