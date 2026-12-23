@@ -1,0 +1,26 @@
+<h1>FleetCare AI</h1>
+
+<input [(ngModel)]="plate" placeholder="Immatriculation">
+<textarea [(ngModel)]="description" placeholder="Décrivez l'incident"></textarea>
+<button (click)="suggest()" [disabled]="!description || loading()">
+  {{ loading() ? 'Analyse en cours…' : "Proposer avec l'IA" }}
+</button>
+
+@if (summary()) { <p><strong>Résumé :</strong> {{ summary() }}</p> }
+
+<input [(ngModel)]="category" placeholder="Catégorie">
+<select [(ngModel)]="priority">
+  <option value="Low">Basse</option>
+  <option value="Medium">Moyenne</option>
+  <option value="High">Haute</option>
+</select>
+<button (click)="save()" [disabled]="!plate || !description">Enregistrer</button>
+
+<p>{{ error() }}</p>
+
+<h2>Incidents</h2>
+<ul>
+  @for (i of incidents(); track i.id) {
+    <li>{{ i.vehiclePlate }} · {{ i.category ?? 'Non classé' }} · {{ i.priority }} : {{ i.description }}</li>
+  }
+</ul>

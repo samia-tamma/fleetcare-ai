@@ -29,7 +29,9 @@ namespace FleetCare.Api.Controllers
             var incident = new Incident
             {
                 VehiclePlate = dto.VehiclePlate,
-                Description = dto.Description
+                Description = dto.Description,
+                Category = dto.Category,
+                Priority = dto.Priority
             };
             db.Incidents.Add(incident);
             await db.SaveChangesAsync();
