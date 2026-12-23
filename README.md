@@ -7,8 +7,8 @@ Application de gestion des incidents d'un parc automobile, assistée par l'IA.
 Aider à traiter les incidents plus vite et à repérer leurs causes récurrentes.
 
 ## Fonctionnalités prévues
-- [ ] Déclarer et suivre un incident
-- [ ] Proposer catégorie, priorité et résumé (IA, validés par l'utilisateur)
+- [x] Déclarer et suivre un incident
+- [x] Proposer catégorie, priorité et résumé (IA, validés par l'utilisateur)
 - [ ] Retrouver les incidents similaires
 - [ ] Suggérer une cause racine
 
