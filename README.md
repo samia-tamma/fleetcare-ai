@@ -1,15 +1,15 @@
 # FleetCare AI
 ![CI](https://github.com/samia-tamma/fleetcare-ai/actions/workflows/ci.yml/badge.svg)
-Application de gestion des incidents d'un parc automobile, assistée par l'IA.
 
-> 🚧 Projet en cours de développement. Toutes les données sont fictives.
+Application de gestion des incidents d'un parc automobile, assistée par une IA locale.
+Toutes les données sont fictives.
 
-## Objectif
-Aider à traiter les incidents plus vite et à repérer leurs causes récurrentes.
+![Écran de FleetCare AI](capture.png)
 
-## Fonctionnalités prévues
-- [x] Déclarer et suivre un incident
-- [x] Proposer catégorie, priorité et résumé (IA, validés par l'utilisateur)
+## Fonctionnalités
+- [x] Déclarer et consulter des incidents
+- [x] Proposer catégorie, priorité et résumé (IA), avant validation par l'utilisateur
+- [x] Tests unitaires et intégration continue
 - [ ] Retrouver les incidents similaires
 - [ ] Suggérer une cause racine
 
@@ -37,7 +37,3 @@ npm install
 npm start
 ```
 Puis ouvrir http://localhost:4200
-
-## Technologies prévues
-ASP.NET Core (.NET 10) · Entity Framework Core · SQL Server · Angular ·
-Microsoft.Extensions.AI · Ollama · Docker · GitHub Actions
