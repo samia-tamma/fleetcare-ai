@@ -15,6 +15,7 @@ export class App {
   description = '';
   category = '';
   priority = 'Medium';
+  labels: Record<string, string> = { Low: 'Basse', Medium: 'Moyenne', High: 'Haute' };
   summary = signal('');
   loading = signal(false);
   error = signal('');

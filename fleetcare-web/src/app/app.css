@@ -1,2 +1,7 @@
 :host { display: block; max-width: 40rem; margin: 2rem auto; font-family: sans-serif; }
 input, textarea, select, button { display: block; width: 100%; box-sizing: border-box; margin: .5rem 0; padding: .6rem; }
+ul { padding: 0; list-style: none; }
+li { border: 1px solid #ddd; border-left: 6px solid; border-radius: 6px; padding: .8rem; margin: .5rem 0; }
+li.High { border-left-color: #d64545; }
+li.Medium { border-left-color: #e8a13a; }
+li.Low { border-left-color: #4a9d5b; }

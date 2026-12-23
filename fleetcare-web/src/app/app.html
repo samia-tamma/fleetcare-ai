@@ -21,6 +21,9 @@
 <h2>Incidents</h2>
 <ul>
   @for (i of incidents(); track i.id) {
-    <li>{{ i.vehiclePlate }} · {{ i.category ?? 'Non classé' }} · {{ i.priority }} : {{ i.description }}</li>
+    <li [class]="i.priority">
+	<strong>{{ i.vehiclePlate }}</strong> · {{ i.category ?? 'Non classé' }} · Priorité {{ labels[i.priority] }}
+	<div>{{ i.description }}</div>
+	</li>
   }
 </ul>
