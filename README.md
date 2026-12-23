@@ -1,4 +1,5 @@
 # FleetCare AI
+![CI](https://github.com/samia-tamma/fleetcare-ai/actions/workflows/ci.yml/badge.svg)
 Application de gestion des incidents d'un parc automobile, assistée par l'IA.
 
 > 🚧 Projet en cours de développement. Toutes les données sont fictives.
