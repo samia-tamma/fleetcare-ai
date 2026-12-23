@@ -1,6 +1,11 @@
-@FleetCare.Api_HostAddress = http://localhost:5096
+POST https://localhost:7175/api/incidents
+Content-Type: application/json
 
-GET {{FleetCare.Api_HostAddress}}/weatherforecast/
-Accept: application/json
+{
+  "vehiclePlate": "AB-123-CD",
+  "description": "Le voyant moteur reste allumé depuis ce matin."
+}
 
 ###
+
+GET https://localhost:7175/api/incidents
