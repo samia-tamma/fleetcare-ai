@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="FleetCare.Api/FleetCare.Api.csproj" />
+  <Project Path="FleetCare.Tests/FleetCare.Tests.csproj" Id="7009c178-691a-413c-9492-7e0d28495d47" />
 </Solution>
