@@ -1,5 +1,7 @@
 using FleetCare.Api.Data;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.AI;
+using OllamaSharp;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +15,9 @@ builder.Services.AddControllers().AddJsonOptions(o =>
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<FleetCareDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("FleetCare")));
+
+builder.Services.AddSingleton<IChatClient>(
+    new OllamaApiClient(new Uri("http://localhost:11434"), "llama3.2"));
 
 var app = builder.Build();
 

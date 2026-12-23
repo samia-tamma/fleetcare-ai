@@ -9,3 +9,13 @@ Content-Type: application/json
 ###
 
 GET https://localhost:7175/api/incidents
+
+
+###
+
+POST https://localhost:7175/api/suggestions
+Content-Type: application/json
+
+{
+  "description": "La pédale de frein est molle et la voiture freine mal."
+}
