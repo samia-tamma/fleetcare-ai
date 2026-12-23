@@ -8,7 +8,7 @@ Aider à traiter les incidents plus vite et à repérer leurs causes récurrente
 
 ## Fonctionnalités prévues
 - [x] Déclarer et suivre un incident
-- [ ] Proposer catégorie, priorité et résumé (IA, validés par l'utilisateur)
+- [x] Proposer catégorie, priorité et résumé (IA, validés par l'utilisateur)
 - [ ] Retrouver les incidents similaires
 - [ ] Suggérer une cause racine
 
